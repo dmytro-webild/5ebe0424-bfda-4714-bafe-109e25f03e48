@@ -149,7 +149,6 @@ export default function LandingPage() {
           ]}
           textboxLayout="default"
           useInvertedBackground={false}
-          animationType="slide-up"
         />
       </div>
 
